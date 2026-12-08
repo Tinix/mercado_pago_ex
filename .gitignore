@@ -24,3 +24,7 @@ mercado_pago_ex-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
+
+# Local secrets
+.env
+.env.*
