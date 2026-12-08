@@ -25,7 +25,7 @@ defmodule MercadoPago.Webhook.Signature do
         |> manifest(request_id, ts)
         |> sign(secret)
 
-      if secure_equal?(expected, String.downcale(received)) do
+      if secure_equal?(expected, String.downcase(received)) do
         :ok
       else
         {:error, :invalid_signature}
